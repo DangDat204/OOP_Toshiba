@@ -1,0 +1,12 @@
+Kế thừa (Generalization/Inheritance) 
+
+SavingAccount và CurrentAccount kế thừa từ Account. Cả hai đều có sẵn number, balance, description và các hành vi deposit/withdraw/checkBalance từ lớp cha, sau đó mở rộng thêm thuộc tính riêng (interest, account_title, status...) và override/bổ sung viewAccount().
+
+Kết hợp (Aggregation)
+
+CustomerController quản lý một danh sách (ArrayList) các đối tượng Customer. Tương tự AccountController quản lý danh sách Account. Đây là quan hệ "một bên chứa, điều khiển vòng đời nhiều đối tượng kia" (add/edit/remove/search) — nhưng Customer/Account vẫn tồn tại độc lập về mặt logic.
+
+
+Liên kết (Association)
+
+Customer liên kết 1-nhiều với Account: một khách hàng có thể sở hữu nhiều tài khoản (saving hoặc current).
