@@ -1,9 +1,6 @@
 package model;
 
-/**
- * Lop CurrentAccount - ke thua tu Account.
- * Tai khoan thanh toan, co them han muc thau chi (overdraftLimit).
- */
+
 public class CurrentAccount extends Account {
 
     private String accountTitle;
@@ -47,10 +44,7 @@ public class CurrentAccount extends Account {
         this.overdraftLimit = overdraftLimit;
     }
 
-    /**
-     * Override withdraw: CurrentAccount duoc phep rut vuot so du
-     * trong gioi han overdraftLimit.
-     */
+    
     @Override
     public boolean withdraw(double amount) {
         if (amount <= 0) {

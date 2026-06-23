@@ -4,9 +4,7 @@ import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Lop Customer - dai dien cho khach hang cua ngan hang.
- */
+
 public class Customer implements Serializable {
 
     private int id;
@@ -17,7 +15,6 @@ public class Customer implements Serializable {
     private String address;
     private String cardNo;
 
-    // Danh sach cac tai khoan ma khach hang nay so huu (1 Customer - nhieu Account)
     private List<Account> accounts;
 
     public Customer() {

@@ -5,10 +5,6 @@ import model.Account;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Lop AccountController - quan ly danh sach Account (add/edit/remove/search).
- * Lam viec voi kieu Account (lop cha) nen co the chua ca SavingAccount va CurrentAccount.
- */
 public class AccountController {
 
     private List<Account> accountList;
@@ -21,9 +17,7 @@ public class AccountController {
         return accountList;
     }
 
-    /**
-     * Them moi tai khoan vao danh sach.
-     */
+  
     public boolean addAccount(Account account) {
         if (account == null) {
             return false;
@@ -36,9 +30,7 @@ public class AccountController {
         return true;
     }
 
-    /**
-     * Sua mo ta / so du cua mot tai khoan (theo so tai khoan).
-     */
+   
     public boolean editAccount(String number, String newDescription) {
         Account a = searchAccountByNumber(number);
         if (a == null) {
@@ -51,9 +43,6 @@ public class AccountController {
         return true;
     }
 
-    /**
-     * Xoa tai khoan theo so tai khoan.
-     */
     public boolean removeAccount(String number) {
         Account a = searchAccountByNumber(number);
         if (a == null) {
@@ -64,9 +53,6 @@ public class AccountController {
         return true;
     }
 
-    /**
-     * Tim tai khoan theo so tai khoan, tra ve null neu khong co.
-     */
     public Account searchAccountByNumber(String number) {
         if (number == null) {
             return null;

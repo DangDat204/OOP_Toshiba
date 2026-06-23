@@ -83,9 +83,7 @@ public class Main {
         System.out.print("Chon chuc nang: ");
     }
 
-    /**
-     * Tao mot vai du lieu mau de demo nhanh
-     */
+    
     private static void seedSampleData() {
         Customer c1 = new Customer(1, "Nguyen Van A", "a@gmail.com", "0901111111",
                 "vana", "Ha Noi", "1234-5678");
@@ -97,7 +95,7 @@ public class Main {
         accountController.addAccount(sa);
     }
 
-    // 1. Mo tai khoan cho khach hang, them tai khoan vao danh sach
+    // 1. Mo tai khoan 
     private static void openAccountForCustomer() {
         System.out.println("--- Mo tai khoan moi ---");
         System.out.print("Nhap ID khach hang (so nguyen): ");
@@ -154,7 +152,7 @@ public class Main {
         }
     }
 
-    // 2. Tim kiem tai khoan tu danh sach
+    // 2. Tim kiem tai khoan 
     private static void searchAccount() {
         System.out.print("Nhap so tai khoan can tim: ");
         String number = sc.nextLine();
@@ -200,7 +198,7 @@ public class Main {
         }
     }
 
-    // 5. Kiem tra (hien thi) so du cua mot tai khoan
+    // 5. Kiem tra so du 
     private static void checkBalance() {
         System.out.print("Nhap so tai khoan: ");
         String number = sc.nextLine();
@@ -212,7 +210,7 @@ public class Main {
         System.out.println("So du hien tai cua tai khoan " + number + " la: " + account.checkBalance());
     }
 
-    // 8. Xoa mot tai khoan khoi danh sach
+    // 8. Xoa mot tai khoan
     private static void removeAccount() {
         System.out.print("Nhap so tai khoan can xoa: ");
         String number = sc.nextLine();
@@ -222,7 +220,7 @@ public class Main {
         }
     }
 
-    // ===== Helper doc input an toan =====
+
     private static int readInt() {
         while (true) {
             try {

@@ -2,9 +2,7 @@ package model;
 
 import java.io.Serializable;
 
-/**
- * Lop Bank - dai dien cho ngan hang, chua thong tin co ban.
- */
+
 public class Bank implements Serializable {
 
     private int code;

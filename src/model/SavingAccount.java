@@ -1,8 +1,6 @@
 package model;
 
-/**
- * Tai khoan tiet kiem co them lai suat (interest).
- */
+
 public class SavingAccount extends Account {
 
     private String accountTitle;
@@ -45,9 +43,7 @@ public class SavingAccount extends Account {
         this.interest = interest;
     }
 
-    /**
-     * Tinh tien lai dua tren so du hien tai va % lai suat.
-     */
+   
     public double calculateInterest() {
         return getBalance() * (interest / 100.0);
     }

@@ -5,9 +5,7 @@ import model.Customer;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Lop CustomerController - quan ly danh sach Customer (add/edit/remove/search).
- */
+
 public class CustomerController {
 
     private List<Customer> customerList;
@@ -20,9 +18,7 @@ public class CustomerController {
         return customerList;
     }
 
-    /**
-     * Them moi khach hang vao danh sach.
-     */
+ 
     public boolean addCustomer(Customer customer) {
         if (customer == null) {
             return false;
@@ -36,9 +32,7 @@ public class CustomerController {
         return true;
     }
 
-    /**
-     * Sua thong tin khach hang
-     */
+   
     public boolean editCustomer(int id, String name, String email, String phoneNo,
                                  String username, String address, String cardNo) {
         Customer c = searchCustomerById(id);
@@ -55,9 +49,6 @@ public class CustomerController {
         return true;
     }
 
-    /**
-     * Xoa khach hang theo id.
-     */
     public boolean removeCustomer(int id) {
         Customer c = searchCustomerById(id);
         if (c == null) {
@@ -68,9 +59,7 @@ public class CustomerController {
         return true;
     }
 
-    /**
-     * Tim khach hang theo id, tra ve null neu khong co.
-     */
+    
     public Customer searchCustomerById(int id) {
         for (Customer c : customerList) {
             if (c.getId() == id) {
@@ -80,9 +69,7 @@ public class CustomerController {
         return null;
     }
 
-    /**
-     * Tim khach hang theo ten (khong phan biet hoa thuong, tim gan dung).
-     */
+ 
     public List<Customer> searchCustomerByName(String name) {
         List<Customer> result = new ArrayList<>();
         if (name == null) {

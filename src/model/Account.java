@@ -52,11 +52,7 @@ public abstract class Account implements Serializable {
         this.owner = owner;
     }
 
-    // ===== Cac nghiep vu chung =====
-
-    /**
-     * Nap tien vao tai khoan.
-     */
+   
     public boolean deposit(double amount) {
         if (amount <= 0) {
             System.out.println("So tien nap phai lon hon 0.");
@@ -66,9 +62,7 @@ public abstract class Account implements Serializable {
         return true;
     }
 
-    /**
-     * Rut tien khoi tai khoan.
-     */
+   
     public boolean withdraw(double amount) {
         if (amount <= 0) {
             System.out.println("So tien rut phai lon hon 0.");
@@ -86,10 +80,6 @@ public abstract class Account implements Serializable {
         return this.balance;
     }
 
-    /**
-     * Moi loai tai khoan con (Saving/Current) se hien thi thong tin
-     * theo cach rieng cua minh -> dung abstract method.
-     */
     public abstract void viewAccount();
 
     @Override
